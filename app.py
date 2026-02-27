@@ -55,6 +55,19 @@ def personagem():
     
     
     
+    
+    
+    
+@app.errorhandler(404)
+def page_not_founded(erro):
+    return render_template('erro404.html')
+    
+#ERRO 500
+@app.errorhandler(500)
+def page_not_founded(erro):
+    return render_template('erro500.html')
+    
+    
 if __name__ == "__main__":
     app.run(debug=True)
     
